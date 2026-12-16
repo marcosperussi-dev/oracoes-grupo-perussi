@@ -1,5 +1,8 @@
 # Orações – Grupo Perussi
 
+
+![Tela do plugin](screenshots/oracoes-grupo-perussi.png)
+
 Plugin WordPress com as **Orações das Horas em áudio** (Laudes, Vesperae e Completorium) e as demais orações do Vatican News em português.
 
 - Shortcodes `[oracoes]` e `[oracoes_das_horas]`
